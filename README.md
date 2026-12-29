@@ -5,13 +5,5 @@
 
 ### 最近在做
 
-...
+**洛希来信**：https://github.com/archibald-nice/roche-letter
 
-### 技术栈
-
-`TypeScript` · `React` · `Python` · `Java` · `PostgreSQL` · `Harness Engeering`
-
-### 更多
-
-- 博客：[archibald-nice.github.io](https://archibald-nice.github.io)
-- GitHub：[@archibald-nice](https://github.com/archibald-nice)
